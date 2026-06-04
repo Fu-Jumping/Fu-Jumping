@@ -6,7 +6,7 @@
 ![Markdown](https://img.shields.io/badge/Markdown-docs-000000?logo=markdown&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-prototype-F24E1E?logo=figma&logoColor=white)
 
-未来希望从事 AI 产品经理方向，重点关注面向 B 端的内容生成工具。
+未来希望从事 AI 产品经理方向，重点关注面向 B 端的内容生成工具
 
 ## Focus
 
